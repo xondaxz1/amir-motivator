@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<title>Amir Chapa Motivator</title>
+
+<style>
+
+body{
+    background:white;
+    font-family:Arial;
+    text-align:center;
+}
+
+.container{
+    margin-top:80px;
+}
+
+h1{
+    color:gold;
+}
+
+button{
+    background:gold;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    font-size:18px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#d4af37;
+}
+
+#text{
+    margin-top:20px;
+    font-size:20px;
+}
+
+.contact{
+    margin-top:40px;
+    font-size:18px;
+}
+
+textarea{
+    width:300px;
+    height:100px;
+    padding:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>
+Assalamu aleykum oka yaxshimisiz ishlariz yaxshimi  
+<br><br>
+Amir Chapa motivator kurslariga hush kelibsiz
+</h1>
+
+<br>
+
+<button onclick="showText()">Bosish</button>
+
+<div id="text"></div>
+
+<div class="contact">
+<br>
+<b>Aloqa uchun:</b><br>
+amirzorbola@gmail.com
+</div>
+
+<br><br>
+
+<h3>Fikr bildirish</h3>
+
+<textarea placeholder="Fikringizni yozing..."></textarea>
+<br><br>
+
+<button onclick="send()">Yuborish</button>
+
+<div id="message"></div>
+
+</div>
+
+<script>
+
+function showText(){
+document.getElementById("text").innerHTML =
+"Harakat qilgan odam albatta muvaffaqiyatga erishadi. Orzularingiz uchun kurashing!";
+}
+
+function send(){
+document.getElementById("message").innerHTML =
+"Sizning fikringiz yuborildi.";
+}
+
+</script>
+
+</body>
+</html>
